@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analyze Planet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="app-page">
+    <main class="center-layout">
+        <section class="form-card">
+            <p class="eyebrow">Planet Module</p>
+            <h1>Analyze Planet</h1>
+            <p class="section-text">
+                Please enter the following information about your planet.
+            </p>
+
+            <form class="analysis-form">
+                <label class="control-group">
+                    <span>Planet Mass (Earth masses)</span>
+                    <input type="number" id="planet-mass" placeholder="Example: 1.0" step="0.1">
+                </label>
+
+                <label class="control-group">
+                    <span>Planet Radius (Earth radii)</span>
+                    <input type="number" id="planet-radius" placeholder="Example: 1.0" step="0.1">
+                </label>
+
+                <label class="control-group">
+                    <span>Distance From Star (AU)</span>
+                    <input type="number" id="planet-distance" placeholder="Example: 1.0" step="0.01">
+                </label>
+
+                <button type="button" class="primary-button" id="analyze-planet-button">Analyze Planet</button>
+            </form>
+
+            <section class="results-card" id="planet-results" hidden>
+                <h2>Planet Results</h2>
+                <p><strong>Mass Compared to Jupiter:</strong> <span id="mass-jupiter-result" ></span></p>
+                <p><strong>Radius Compared to Jupiter:</strong> <span id="radius-jupiter-result"></span></p>
+                <p><strong>Habitable Zone Inner Boundary:</strong> <span id="inner-boundary-result"></span></p>
+                <p><strong>Habitable Zone Outer Boundary:</strong> <span id="outer-boundary-result"></span></p>
+                <p><strong>In Habitable Zone:</strong> <span id="in-zone-result"></span></p>
+                <p><strong>Potentially Habitable:</strong> <span id="habitability-result"></span></p>
+            </section>
+
+            <div class="link-row">
+                <a class="back-link" href="Index.html">Back to Home</a>
+                <a class="back-link" href="star.html">Back to Star Module</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

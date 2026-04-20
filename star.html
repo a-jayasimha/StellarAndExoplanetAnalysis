@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analyze Star</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="app-page">
+    <main class="center-layout">
+        <section class="form-card" id="star-card">
+            <p class="eyebrow">Star Module</p>
+            <h1>Analyze Star</h1>
+            <p class="section-text">
+                Please put in the following information of your star!
+            </p>
+
+
+            <form class="analysis-form">
+                <label class="control-group">
+                    <span>Star Temperature (Kelvin)</span>
+                    <input type="number" id="temperature" placeholder="Example: 5778">
+                </label>
+
+                <label class="control-group">
+                    <span>Star Radius (In Solar Radii)</span>
+                    <input type="number" id="radius" placeholder="Example: 1.0" step="0.1">
+                </label>
+
+                <button type="button" class="primary-button" id="analyze-star-button">Analyze Information</button>
+            </form>
+
+            <section class="results-card" id="star-results" hidden>
+                <h2>Analysis Results</h2>
+                <p><strong>Spectral Class:</strong> <span id="spectral-class-result"></span></p>
+                <p><strong>Color:</strong> <span id="color-result"></span></p>
+                <p><strong>Relative Luminosity (in solar luminosities):</strong> <span id="luminosity-result"></span></p>
+            </section>
+
+            <div class="link-row">
+                <a class="back-link" href="Index.html">Back to Home</a>
+                <a class="back-link" href="planet.html">Go to Planet Module</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
